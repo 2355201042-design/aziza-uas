@@ -1,0 +1,83 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="tertiary">
+    <ion-title>Kelola Blouse</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card color="light">
+    <ion-card-header>
+      <ion-item lines="none" color="transparent">
+        <ion-icon name="basket-outline" slot="start" color="tertiary"></ion-icon>
+        <ion-card-title>Ringkasan Toko Blouse</ion-card-title>
+      </ion-item>
+    </ion-card-header>
+    
+    <ion-card-content>
+      <p style="margin-bottom: 8px;">
+        <ion-badge color="primary">Total Koleksi: 10 Model</ion-badge>
+      </p>
+      <p>
+        <ion-icon name="sparkles" color="warning"></ion-icon> 
+        <b>Terlaris:</b> Korean Ruffle Blouse Pinky
+      </p>
+      <p>
+        <ion-icon name="ribbon" color="danger"></ion-icon> 
+        <b>Promo Aktif:</b> Voucher Diskon "CUTEBLOUSE" 15%
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <h3 class="ion-padding-start" style="color: var(--ion-color-tertiary);">
+    <ion-icon name="add-circle-outline"></ion-icon> Tambah Koleksi Blouse
+  </h3>
+  
+  <form>
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="shirt-outline" slot="start" color="medium"></ion-icon>
+      <ion-input label="Nama Blouse" labelPlacement="stacked" type="text" [(ngModel)]="namaProduk" name="nama" placeholder="Contoh: Ribbon Linen Blouse"></ion-input>
+    </ion-item>
+
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="document-text-outline" slot="start" color="medium"></ion-icon>
+      <ion-textarea label="Deskripsi Detail" labelPlacement="stacked" [(ngModel)]="deskripsi" name="deskripsi" placeholder="Sebutkan bahan (Linen/Chiffon) dan ukuran detail..."></ion-textarea>
+    </ion-item>
+
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="pricetag-outline" slot="start" color="medium"></ion-icon>
+      <ion-input label="Harga Toko (Rp)" labelPlacement="stacked" type="number" [(ngModel)]="harga" name="harga" placeholder="0"></ion-input>
+    </ion-item>
+
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="file-tray-full-outline" slot="start" color="medium"></ion-icon>
+      <ion-input label="Jumlah Stok Masuk" labelPlacement="stacked" type="number" [(ngModel)]="stok" name="stok" placeholder="0"></ion-input>
+    </ion-item>
+
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="options-outline" slot="start" color="medium"></ion-icon>
+      <ion-select label="Kategori Gaya" labelPlacement="stacked" [(ngModel)]="kategori" name="kategori" placeholder="Pilih Kategori Blouse">
+        <ion-select-option value="korea">Blouse Gaya Korea</ion-select-option>
+        <ion-select-option value="vintage">Blouse Vintage / Klasik</ion-select-option>
+        <ion-select-option value="kasual">Blouse Kasual Harian</ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item class="ion-margin-bottom">
+      <ion-icon name="flash-outline" slot="start" color="warning"></ion-icon>
+      <ion-toggle color="warning" [(ngModel)]="statusPromo" name="promo">Pasang di Banner Promo Utama</ion-toggle>
+    </ion-item>
+
+    <div class="ion-padding">
+      <ion-button expand="block" color="success">
+        <ion-icon name="cloud-upload-outline" slot="start"></ion-icon>
+        Simpan & Publikasikan Blouse
+      </ion-button>
+    </div>
+  </form>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar color="light">
+    <ion-title size="small" class="ion-text-center">Sistem Inventaris Toko Fashion Lucu v1.0</ion-title>
+  </ion-toolbar>
+</ion-footer>

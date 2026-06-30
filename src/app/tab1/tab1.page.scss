@@ -1,0 +1,22 @@
+// Kustomisasi agar checkbox terlihat seperti tombol suka/heart yang estetik
+.wishlist-heart {
+  --size: 22px;
+  --checkbox-background-checked: transparent;
+  --border-color: #ccc;
+  --border-color-checked: transparent;
+  --border-radius: 50%;
+  
+  ion-icon {
+    transition: transform 0.2s ease-in-out;
+  }
+
+  &.checkbox-checked ion-icon {
+    transform: scale(1.2);
+    color: var(--ion-color-danger, #eb445a);
+  }
+}
+
+ion-item {
+  margin-left: 10px;
+  margin-right: 10px;
+}
